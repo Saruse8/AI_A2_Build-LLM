@@ -1,0 +1,10 @@
+# Python virtual environment (install with: pip install -r 03_small_model/requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Personal study notes (not part of the submission)
+denik.md

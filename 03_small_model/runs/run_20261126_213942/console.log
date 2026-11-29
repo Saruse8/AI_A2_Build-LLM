@@ -1,0 +1,589 @@
+[run] output dir: runs/run_20261126_213942
+[run] torch 2.15.0, CPU threads: 4
+[data] encoding: o200k_base
+[data] corpus: fineweb_corpus.txt (22,044 chars -> 4,731 tokens)
+[data] token file: fineweb_tokens.txt (4,731 IDs)
+[data] OK: token IDs match the corpus (match). Using token file.
+[data] using 4,731 tokens, 1,814 unique IDs
+[vocab] o200k_base size: 200,019 -> compact vocab: 1,814
+[data] train tokens: 4,258 | val tokens: 473
+[model] 637,184 parameters | {'vocab_size': 1814, 'seq_len': 64, 'd_model': 128, 'n_layer': 2, 'n_head': 4, 'dropout': 0.1}
+[eval] val loss before training: 7.5315 (uniform baseline ln(V) = 7.5033)
+
+--- sample [before training] step 0 | prompt='The company is' | seed=1234 ---
+The company is Restaurant feelings”ary myself FREE Hit HEREilers agree Mar languages17 College Kari ran Regional Signing predictsiss bench April infected treatment adult cross silenttime went keep Webstate” Chemical Ultras Live through Discovery better10
+---
+
+[train] training for ~60 s of compute (batch 16 x seq 64 = 1024 tokens/step)
+  step |     loss |  elapsed |   tokens/s
+     1 |   7.5277 |     0.1s |      13455
+     5 |   7.3117 |     0.3s |      18966
+    10 |   7.1232 |     0.5s |      21623
+    15 |   6.6788 |     0.6s |      24245
+    20 |   6.3972 |     0.8s |      25824
+
+--- sample [step 20] step 20 | prompt='The company is' | seed=1234 ---
+The company is the. to and in in on  on201307 Collection shop extremely Jurou Mill experience Upcomingcycled inches crates Exhibition Alsocycled111 extremely Studio hope textiles media textiles beside media neat States Alsoater O Mill
+---
+    25 |   6.4264 |     0.9s |      27284
+    30 |   6.4975 |     1.1s |      28384
+    35 |   6.2478 |     1.2s |      29240
+    40 |   6.0307 |     1.4s |      29903
+
+--- sample [step 40] step 40 | prompt='The company is' | seed=1234 ---
+The company is the201 new ranked in    an201 Illinois  the1 Illinois2  August of of of the   201  and22 . the  and a  the its.
+---
+    45 |   5.7884 |     1.5s |      30435
+    50 |   5.7969 |     1.7s |      30839
+    55 |   5.3941 |     1.8s |      31139
+    60 |   5.3011 |     1.9s |      31579
+
+--- sample [step 60] step 60 | prompt='The company is' | seed=1234 ---
+The company is Br. Bowman in the300 on 3: second-L)(1 of the1:10 of the24 chocolate24burn in  new2.)(ana has the 11 20125.
+---
+    65 |   5.0851 |     2.1s |      32090
+    70 |   4.8951 |     2.2s |      32516
+    75 |   4.8752 |     2.3s |      32887
+    80 |   4.6377 |     2.5s |      33262
+
+--- sample [step 80] step 80 | prompt='The company is' | seed=1234 ---
+The company is the2012 During Inspection During|| During3 is R 24 Inspection During2 food August2 InspectionCorrect hands) employees. August During32 Critical Repeat “ employee Bowman and using 20135
+---
+    85 |   4.4991 |     2.6s |      33561
+    90 |   4.2195 |     2.7s |      33841
+    95 |   4.1421 |     2.9s |      33770
+   100 |   3.8016 |     3.1s |      33490
+
+--- sample [step 100] step 100 | prompt='The company is' | seed=1234 ---
+The company is sales product has the Rapid than 163:10 –)(122 at the followingRE, the following food food product has and Cadbury chocolate made. August finish using 20115
+---
+   105 |   3.5216 |     3.2s |      33363
+   110 |   3.3141 |     3.4s |      33252
+   115 |   3.0499 |     3.6s |      32788
+   120 |   3.0094 |     3.7s |      32779
+
+--- sample [step 120] step 120 | prompt='The company is' | seed=1234 ---
+The company is supporting the U Connect Live Live session is being launched by Philadelphia with with Cadbury1. Bowman of the Week” in a newbury and Cadbury chocolate made Bowman Bowman was a 2011.
+---
+   125 |   2.8443 |     3.9s |      32897
+   130 |   2.7098 |     4.0s |      33027
+   135 |   2.4193 |     4.2s |      33159
+   140 |   2.3731 |     4.3s |      33297
+
+--- sample [step 140] step 140 | prompt='The company is' | seed=1234 ---
+The company is supporting the new cheese for the Illinois, October 1 – at the first year. Augustana of the Week” in the chilled chocolate spread made policy. Kraft Upon brands and launching in the newbury
+---
+   145 |   2.1039 |     4.4s |      33427
+   150 |   2.0856 |     4.6s |      33555
+   155 |   2.0720 |     4.7s |      33669
+   160 |   1.8734 |     4.9s |      33774
+
+--- sample [step 160] step 160 | prompt='The company is' | seed=1234 ---
+The company is supporting the U Connect Live session that is an art art history major. Kraft Foods has taken the first year. Kraft believes the chilled chocolate spread is blocked by launching has taken the veryRunner of itsbury
+---
+   165 |   1.5591 |     5.0s |      33883
+   170 |   1.6023 |     5.1s |      33983
+   175 |   1.5301 |     5.3s |      34062
+   180 |   1.3956 |     5.4s |      33930
+
+--- sample [step 180] step 180 | prompt='The company is' | seed=1234 ---
+The company is supporting the new times out of 2013. Augustana, finished 2m marketing manager Bruce Newman said: If you if they leverage the RRE. “The UK UK product GTINs
+---
+   185 |   1.2230 |     5.6s |      33916
+   190 |   1.2327 |     5.8s |      33600
+   195 |   1.0890 |     6.0s |      33296
+   200 |   1.0277 |     6.2s |      33191
+
+--- sample [step 200] step 200 | prompt='The company is' | seed=1234 ---
+The company is supporting the £10 over the 2013. Augustana, September 2m marketing manager Bruce Newman said: “The product has a new Philadelphia with a snack. A complete employee health policy is
+---
+   205 |   0.9995 |     6.3s |      33218
+   210 |   0.9654 |     6.5s |      33291
+   215 |   0.7299 |     6.6s |      33284
+   220 |   0.7092 |     6.8s |      33261
+
+--- sample [step 220] step 220 | prompt='The company is' | seed=1234 ---
+The company is acceptable." I sat here earlier that to some other place months, for two months, anything to happen, anything to happen, anything to happen, and it didnt. Two months, anything to happen,
+---
+   225 |   0.7000 |     6.9s |      33199
+   230 |   0.7312 |     7.1s |      33219
+   235 |   0.5952 |     7.2s |      33249
+   240 |   0.6510 |     7.4s |      33311
+
+--- sample [step 240] step 240 | prompt='The company is' | seed=1234 ---
+The company is supporting the launch with a 2m marketing budget in 2011 and the 2 and is targeting 2011. Kraft is targeting 2m – in the first year. Kraft believes the
+---
+   245 |   0.5321 |     7.5s |      33343
+   250 |   0.4522 |     7.7s |      33357
+   255 |   0.6507 |     7.8s |      33352
+   260 |   0.4942 |     8.0s |      33400
+
+--- sample [step 260] step 260 | prompt='The company is' | seed=1234 ---
+The company is supporting the launch with a 2009 launch.6%% value share of the chocolate spread spread market. Kraft believes the new product has the potential to do very well and is being launched on September
+---
+   265 |   0.4716 |     8.1s |      33449
+   270 |   0.4254 |     8.3s |      33499
+   275 |   0.3711 |     8.4s |      33556
+   280 |   0.4235 |     8.5s |      33560
+
+--- sample [step 280] step 280 | prompt='The company is' | seed=1234 ---
+The company is supporting the launch with a 2m in the launch with a 2m in a 2m in Rock Island, Illinois on September 24. It was an impressive second place finish for head
+---
+   285 |   0.3700 |     8.7s |      33538
+   290 |   0.4098 |     8.9s |      33518
+   295 |   0.3539 |     9.0s |      33583
+   300 |   0.3404 |     9.1s |      33651
+
+--- sample [step 300] step 300 | prompt='The company is' | seed=1234 ---
+The company is being launched suppliers with 11 February and will be appear in the first year. It was an impressive second place finish for head coach Paul Olsen’s crew as they beat four nationally ranked teams. August
+---
+   305 |   0.4324 |     9.3s |      33704
+   310 |   0.3202 |     9.4s |      33763
+   315 |   0.2524 |     9.5s |      33822
+   320 |   0.2821 |     9.7s |      33819
+
+--- sample [step 320] step 320 | prompt='The company is' | seed=1234 ---
+The company is supporting the launch with 6% value share of the chocolate spread market. Kraft Foods UK marketing manager Bruce Newman said: “The UK product would be positioned as a snack.” You must be a registered
+---
+   325 |   0.2701 |     9.8s |      33791
+   330 |   0.2895 |    10.0s |      33684
+   335 |   0.3191 |    10.5s |      32762
+   340 |   0.2577 |    10.9s |      32085
+
+--- sample [step 340] step 340 | prompt='The company is' | seed=1234 ---
+The company is acceptable." I sat here, for that to happen, anything to happen, anything to happen, anything to happen, anything to happen, and it didnt. Two months, anything to happen, anything to
+---
+   345 |   0.4069 |    11.0s |      32039
+   350 |   0.2921 |    11.2s |      31914
+   355 |   0.3034 |    11.5s |      31715
+   360 |   0.3213 |    11.7s |      31535
+
+--- sample [step 360] step 360 | prompt='The company is' | seed=1234 ---
+The company is acceptable." I sat here, for two months, for two months, waiting for that to happen, and it didnt. Two months, on your own terms, you can, you could have written a
+---
+   365 |   0.2531 |    11.9s |      31437
+   370 |   0.2784 |    12.1s |      31288
+   375 |   0.2196 |    12.4s |      31072
+   380 |   0.2777 |    12.6s |      30902
+
+--- sample [step 380] step 380 | prompt='The company is' | seed=1234 ---
+The company is more here in a snack. “The breakfast market in countries such as Germany is more developed, and our consumer research firmly identified Philadelphia with Cadbury as a snack.” You must be a registered member to
+---
+   385 |   0.2943 |    12.8s |      30778
+   390 |   0.2362 |    13.0s |      30655
+   395 |   0.2638 |    13.2s |      30534
+   400 |   0.1839 |    13.5s |      30414
+
+--- sample [step 400] step 400 | prompt='The company is' | seed=1234 ---
+The company is more than 1) Employee training, particularly symptoms of illness and prevention of the Big Five illnesses (see "The Big Five Foodborne Illnesses Information Sheet" handout); and 2)
+---
+   405 |   0.2306 |    13.7s |      30298
+   410 |   0.2374 |    13.9s |      30155
+   415 |   0.2129 |    14.1s |      30103
+   420 |   0.2134 |    14.4s |      29934
+
+--- sample [step 420] step 420 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the new product has the potential to do
+---
+   425 |   0.2145 |    14.6s |      29712
+   430 |   0.2172 |    14.9s |      29636
+   435 |   0.1714 |    15.1s |      29570
+   440 |   0.1818 |    15.5s |      29144
+
+--- sample [step 440] step 440 | prompt='The company is' | seed=1234 ---
+The company is targeting £10m in the first year. In a new cheese for the first year. The new cheese and chocolate spread is targeting £10m in the first year. The new cheese and chocolate spread
+---
+   445 |   0.1774 |    15.7s |      29111
+   450 |   0.1643 |    15.9s |      29036
+   455 |   0.1503 |    16.1s |      28962
+   460 |   0.1789 |    16.3s |      28882
+
+--- sample [step 460] step 460 | prompt='The company is' | seed=1234 ---
+The company is acceptable." I sat here, for two months, for two months, waiting for that to happen, and it didnt. Two months, on your own terms, you could have written a similar post to
+---
+   465 |   0.2219 |    16.5s |      28797
+   470 |   0.1663 |    16.8s |      28725
+   475 |   0.1827 |    17.0s |      28647
+   480 |   0.1601 |    17.2s |      28558
+
+--- sample [step 480] step 480 | prompt='The company is' | seed=1234 ---
+The company is acceptable." I sat here, for two months, waiting for that to happen, and it didnt. Two months, on your own terms, you could have written a similar post to yesterdays
+---
+   485 |   0.2178 |    17.4s |      28478
+   490 |   0.1965 |    17.7s |      28419
+   495 |   0.2054 |    17.9s |      28358
+   500 |   0.1746 |    18.1s |      28327
+
+--- sample [step 500] step 500 | prompt='The company is' | seed=1234 ---
+The company is targeting sales since its October 2010 launch and has a 6.6% value share of the chocolate spread market. Kraft believes the new product has sales in the potential to do spread is targeting
+---
+   505 |   0.1416 |    18.3s |      28305
+   510 |   0.2099 |    18.5s |      28244
+   515 |   0.1565 |    18.7s |      28204
+   520 |   0.1739 |    18.9s |      28133
+
+--- sample [step 520] step 520 | prompt='The company is' | seed=1234 ---
+The company is being launched has a snack. be a snack.” You must be a registered member to view this page.| If you are already a member, sign in now. To register for your own account, sign
+---
+   525 |   0.1690 |    19.1s |      28080
+   530 |   0.2395 |    19.4s |      28017
+   535 |   0.1655 |    19.6s |      27956
+   540 |   0.1444 |    19.8s |      27893
+
+--- sample [step 540] step 540 | prompt='The company is' | seed=1234 ---
+The company is targeting sales in the first year. The new cheese and chocolate spread is being launched on 1 February and will be appear in the chilled dairy aisle next to plain Philadelphia Light. It is launching in a
+---
+   545 |   0.1531 |    20.0s |      27877
+   550 |   0.1597 |    20.2s |      27844
+   555 |   0.1210 |    20.4s |      27820
+   560 |   0.1339 |    20.6s |      27778
+
+--- sample [step 560] step 560 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury as a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   565 |   0.1996 |    20.9s |      27699
+   570 |   0.2338 |    21.2s |      27579
+   575 |   0.1396 |    21.4s |      27475
+   580 |   0.1385 |    21.7s |      27398
+
+--- sample [step 580] step 580 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   585 |   0.1574 |    22.1s |      27150
+   590 |   0.1435 |    22.4s |      26963
+   595 |   0.1133 |    22.9s |      26610
+   600 |   0.1727 |    23.2s |      26512
+
+--- sample [step 600] step 600 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light. Kraft believes the new product has the new product has the potential to do very well and is
+---
+   605 |   0.1387 |    23.4s |      26466
+   610 |   0.1687 |    23.6s |      26436
+   615 |   0.1803 |    23.8s |      26418
+   620 |   0.1820 |    24.1s |      26364
+
+--- sample [step 620] step 620 | prompt='The company is' | seed=1234 ---
+The company is supporting the first launch and targeting 2,000 tonnes in volume sales – in volume sales – in the first year. The new Philadelphia Light and Cadbury would have the same market value as Garlic &
+---
+   625 |   0.1270 |    24.3s |      26371
+   630 |   0.1652 |    24.5s |      26305
+   635 |   0.1313 |    24.7s |      26338
+   640 |   0.1226 |    24.9s |      26330
+
+--- sample [step 640] step 640 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   645 |   0.1198 |    25.0s |      26375
+   650 |   0.1725 |    25.2s |      26410
+   655 |   0.1225 |    25.4s |      26430
+   660 |   0.1762 |    25.6s |      26448
+
+--- sample [step 660] step 660 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   665 |   0.1687 |    25.7s |      26468
+   670 |   0.1659 |    25.9s |      26470
+   675 |   0.1445 |    26.1s |      26510
+   680 |   0.1074 |    26.2s |      26555
+
+--- sample [step 680] step 680 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   685 |   0.0939 |    26.4s |      26602
+   690 |   0.1352 |    26.5s |      26620
+   695 |   0.1164 |    26.7s |      26629
+   700 |   0.1666 |    26.9s |      26614
+
+--- sample [step 700] step 700 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury as a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   705 |   0.1379 |    27.2s |      26560
+   710 |   0.0964 |    27.4s |      26533
+   715 |   0.1179 |    27.6s |      26519
+   720 |   0.1201 |    27.8s |      26488
+
+--- sample [step 720] step 720 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   725 |   0.1044 |    28.1s |      26407
+   730 |   0.1352 |    28.4s |      26362
+   735 |   0.1257 |    28.6s |      26348
+   740 |   0.1101 |    28.8s |      26322
+
+--- sample [step 740] step 740 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   745 |   0.0717 |    29.0s |      26302
+   750 |   0.1130 |    29.2s |      26273
+   755 |   0.0914 |    29.5s |      26246
+   760 |   0.1368 |    29.7s |      26228
+
+--- sample [step 760] step 760 | prompt='The company is' | seed=1234 ---
+The company is supporting the launch with a £1.2m in sales since its October 2010 launch and has a 6% value share of the chocolate spread market. Kraft Foods UK marketing manager Bruce Newman
+---
+   765 |   0.1150 |    29.9s |      26219
+   770 |   0.1189 |    30.1s |      26187
+   775 |   0.0878 |    30.3s |      26199
+   780 |   0.1099 |    30.5s |      26195
+
+--- sample [step 780] step 780 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury as a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   785 |   0.0933 |    30.7s |      26209
+   790 |   0.1066 |    30.9s |      26204
+   795 |   0.1190 |    31.1s |      26175
+   800 |   0.0881 |    31.4s |      26097
+
+--- sample [step 800] step 800 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   805 |   0.1066 |    31.6s |      26114
+   810 |   0.1068 |    31.7s |      26126
+   815 |   0.0766 |    31.9s |      26137
+   820 |   0.1058 |    32.1s |      26140
+
+--- sample [step 820] step 820 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   825 |   0.0956 |    32.3s |      26150
+   830 |   0.1213 |    32.5s |      26152
+   835 |   0.0941 |    32.7s |      26151
+   840 |   0.1178 |    32.9s |      26123
+
+--- sample [step 840] step 840 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury as a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   845 |   0.1183 |    33.1s |      26124
+   850 |   0.0672 |    33.3s |      26119
+   855 |   0.1187 |    33.5s |      26121
+   860 |   0.1171 |    33.7s |      26101
+
+--- sample [step 860] step 860 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   865 |   0.1082 |    33.9s |      26103
+   870 |   0.1150 |    34.2s |      26065
+   875 |   0.1002 |    34.4s |      26045
+   880 |   0.0823 |    34.6s |      26017
+
+--- sample [step 880] step 880 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   885 |   0.0906 |    34.8s |      26007
+   890 |   0.0818 |    35.1s |      26000
+   895 |   0.0769 |    35.3s |      25978
+   900 |   0.1268 |    35.5s |      25955
+
+--- sample [step 900] step 900 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   905 |   0.1166 |    35.7s |      25958
+   910 |   0.1315 |    35.9s |      25922
+   915 |   0.0534 |    36.2s |      25906
+   920 |   0.0827 |    36.4s |      25913
+
+--- sample [step 920] step 920 | prompt='The company is' | seed=1234 ---
+The company is targeting £10m in sales in the first year. The new cheese and chocolate spread is being launched on 1 February and will be appear in the chilled dairy aisle next to plain Philadelphia Light. It
+---
+   925 |   0.0700 |    36.6s |      25912
+   930 |   0.0693 |    36.8s |      25891
+   935 |   0.0752 |    37.0s |      25883
+   940 |   0.0900 |    37.2s |      25875
+
+--- sample [step 940] step 940 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   945 |   0.1084 |    37.4s |      25887
+   950 |   0.1028 |    37.6s |      25892
+   955 |   0.0888 |    37.8s |      25881
+   960 |   0.0663 |    38.0s |      25877
+
+--- sample [step 960] step 960 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+   965 |   0.1112 |    38.2s |      25835
+   970 |   0.0621 |    38.6s |      25717
+   975 |   0.0908 |    38.9s |      25657
+   980 |   0.0672 |    39.1s |      25638
+
+--- sample [step 980] step 980 | prompt='The company is' | seed=1234 ---
+The company is supporting the launch with a £3.2m marketing budget in 2012 and is targeting 2,000 tonnes in volume sales – equivalent to about £10m – in the first year.
+---
+   985 |   0.0701 |    39.4s |      25629
+   990 |   0.0917 |    39.6s |      25604
+   995 |   0.0798 |    39.8s |      25584
+  1000 |   0.0632 |    40.0s |      25570
+
+--- sample [step 1000] step 1000 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1005 |   0.0980 |    40.3s |      25537
+  1010 |   0.0904 |    40.7s |      25430
+  1015 |   0.0774 |    40.9s |      25397
+  1020 |   0.1002 |    41.4s |      25227
+
+--- sample [step 1020] step 1020 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1025 |   0.0850 |    41.7s |      25161
+  1030 |   0.0674 |    42.1s |      25036
+  1035 |   0.0856 |    42.4s |      24997
+  1040 |   0.0566 |    42.7s |      24937
+
+--- sample [step 1040] step 1040 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1045 |   0.0695 |    42.9s |      24943
+  1050 |   0.0599 |    43.2s |      24915
+  1055 |   0.1044 |    43.5s |      24851
+  1060 |   0.0803 |    43.7s |      24828
+
+--- sample [step 1060] step 1060 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1065 |   0.0934 |    44.0s |      24797
+  1070 |   0.0716 |    44.3s |      24733
+  1075 |   0.0588 |    44.6s |      24708
+  1080 |   0.0796 |    44.8s |      24713
+
+--- sample [step 1080] step 1080 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1085 |   0.0582 |    45.0s |      24715
+  1090 |   0.0627 |    45.3s |      24638
+  1095 |   0.0729 |    45.7s |      24533
+  1100 |   0.0886 |    46.1s |      24409
+
+--- sample [step 1100] step 1100 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1105 |   0.0541 |    46.5s |      24344
+  1110 |   0.0647 |    46.7s |      24332
+  1115 |   0.0838 |    46.9s |      24340
+  1120 |   0.0934 |    47.2s |      24309
+
+--- sample [step 1120] step 1120 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1125 |   0.0802 |    47.6s |      24221
+  1130 |   0.0669 |    47.9s |      24145
+  1135 |   0.0701 |    48.3s |      24063
+  1140 |   0.0694 |    48.6s |      24024
+
+--- sample [step 1140] step 1140 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1145 |   0.0663 |    48.8s |      24030
+  1150 |   0.0704 |    49.0s |      24015
+  1155 |   0.1041 |    49.3s |      24002
+  1160 |   0.0849 |    49.5s |      23991
+
+--- sample [step 1160] step 1160 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1165 |   0.0684 |    49.7s |      23999
+  1170 |   0.0506 |    49.9s |      23997
+  1175 |   0.0591 |    50.1s |      23998
+  1180 |   0.0442 |    50.4s |      23995
+
+--- sample [step 1180] step 1180 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1185 |   0.0687 |    50.6s |      24001
+  1190 |   0.0794 |    50.8s |      23998
+  1195 |   0.0787 |    51.0s |      23997
+  1200 |   0.0831 |    51.2s |      23995
+
+--- sample [step 1200] step 1200 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1205 |   0.0653 |    51.4s |      23996
+  1210 |   0.0955 |    51.6s |      23994
+  1215 |   0.0604 |    51.9s |      23992
+  1220 |   0.0515 |    52.1s |      23989
+
+--- sample [step 1220] step 1220 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1225 |   0.0718 |    52.3s |      23985
+  1230 |   0.0692 |    52.6s |      23954
+  1235 |   0.0804 |    52.8s |      23954
+  1240 |   0.0419 |    53.0s |      23961
+
+--- sample [step 1240] step 1240 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1245 |   0.0585 |    53.2s |      23966
+  1250 |   0.0477 |    53.4s |      23963
+  1255 |   0.0687 |    53.6s |      23963
+  1260 |   0.0547 |    53.8s |      23964
+
+--- sample [step 1260] step 1260 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1265 |   0.0530 |    54.0s |      23968
+  1270 |   0.0663 |    54.3s |      23964
+  1275 |   0.0650 |    54.5s |      23964
+  1280 |   0.0490 |    54.7s |      23961
+
+--- sample [step 1280] step 1280 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1285 |   0.0777 |    54.9s |      23962
+  1290 |   0.0624 |    55.1s |      23959
+  1295 |   0.0553 |    55.3s |      23959
+  1300 |   0.0612 |    55.6s |      23940
+
+--- sample [step 1300] step 1300 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1305 |   0.0660 |    55.8s |      23945
+  1310 |   0.0693 |    56.0s |      23949
+  1315 |   0.0509 |    56.2s |      23948
+  1320 |   0.0690 |    56.4s |      23948
+
+--- sample [step 1320] step 1320 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1325 |   0.0727 |    56.6s |      23953
+  1330 |   0.0721 |    56.9s |      23952
+  1335 |   0.0734 |    57.1s |      23951
+  1340 |   0.0816 |    57.3s |      23951
+
+--- sample [step 1340] step 1340 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1345 |   0.0501 |    57.5s |      23957
+  1350 |   0.0700 |    57.7s |      23957
+  1355 |   0.0707 |    57.9s |      23955
+  1360 |   0.0397 |    58.2s |      23948
+
+--- sample [step 1360] step 1360 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1365 |   0.0646 |    58.4s |      23953
+  1370 |   0.0668 |    58.6s |      23953
+  1375 |   0.0557 |    58.8s |      23951
+  1380 |   0.0404 |    59.0s |      23948
+
+--- sample [step 1380] step 1380 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1385 |   0.0673 |    59.2s |      23951
+  1390 |   0.0630 |    59.4s |      23949
+  1395 |   0.0593 |    59.7s |      23945
+  1400 |   0.0632 |    59.9s |      23944
+
+--- sample [step 1400] step 1400 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+  1404 |   0.0696 |    60.0s |      23947  (last step)
+
+[eval] val loss after training: 16.199
+
+--- sample [final] step 1404 | prompt='The company is' | seed=1234 ---
+The company is bringing together two of its brands and launching Philadelphia with Cadbury, a chilled chocolate spread made from Philadelphia Light and Cadbury chocolate. Kraft believes the new product has the potential to do very well and is
+---
+[train] 1404 steps, 1,437,696 tokens, 60.0 s training compute, 63.3 s wall-clock incl. sampling
+
+[saved] runs/run_20261126_213942/: console.log, train_log.csv, loss_plot.png, samples.txt, samples.jsonl, checkpoint.pt, run_summary.json

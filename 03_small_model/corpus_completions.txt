@@ -1,0 +1,109 @@
+# checkpoint: runs/run_20261126_213942/checkpoint.pt
+# chosen sentence (appears verbatim in fineweb_corpus.txt): The Vikings had ten runners run a time of 26:01 or faster.
+# opening word 'The' starts 11 sentences in the corpus
+# beginning (3 words): The Vikings had
+# beginning o200k token ids: [976, 90351, 1458] (all present in model vocabulary)
+# n=100 | max_new_tokens=30 | temperature=0.8 | top_k=40 | seeds 1234..1333
+# unique completions: 2 of 100
+# completions that reproduce the original sentence exactly: 98 of 100
+
+  1. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+  2. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+  3. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+  4. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+  5. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+  6. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+  7. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+  8. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+  9. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 10. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 11. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 12. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 13. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 14. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 15. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 16. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 17. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 18. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 19. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 20. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 21. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 22. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 23. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 24. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 25. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 26. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 27. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 28. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 29. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 30. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 31. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 32. The Vikings had ten runners in a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 33. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 34. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 35. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 36. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 37. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 38. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 39. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 40. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 41. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 42. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 43. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 44. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 45. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 46. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 47. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 48. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 49. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 50. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 51. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 52. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 53. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 54. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 55. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 56. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 57. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 58. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 59. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 60. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 61. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 62. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 63. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 64. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 65. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 66. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 67. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 68. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 69. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 70. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 71. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 72. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 73. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 74. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 75. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 76. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 77. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 78. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 79. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 80. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 81. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 82. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 83. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 84. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 85. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 86. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 87. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 88. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 89. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 90. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 91. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 92. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 93. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 94. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 95. The Vikings had ten runners in a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 96. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 97. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 98. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+ 99. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 
+100. The Vikings had ten runners run a time of 26:01 or faster. Tim Thornburg of Wisconsin-Stevens Point won the individual race with a time of 

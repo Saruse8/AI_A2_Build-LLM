@@ -1,0 +1,14 @@
+{
+  "encoding": "o200k_base",
+  "corpus_path": "fineweb_corpus.txt",
+  "tokens_path": "fineweb_tokens.txt",
+  "corpus_chars": 22044,
+  "expected_token_count": 4731,
+  "given_token_count": 4731,
+  "invalid_ids": [],
+  "invalid_id_count": 0,
+  "status": "match",
+  "source": "token_file",
+  "used_token_count": 4731,
+  "unique_tokens": 1814
+}
