@@ -1,38 +1,38 @@
-# 6c – Výpočet zisku maloobchodníka: thinking vs. non-thinking model
+# 6c – Retailer's profit: thinking vs. non-thinking model
 
-**Zadání (prompt):**
+**Task (prompt):**
 > A retailer buys 1,247 units at €38.75 each. It sells 83% of them, rounded down to whole units, at €64.90 each with a 12% discount. Customers return 7% of the sold units, rounded down, for full refunds; those units cannot be resold. Unsold units sell for €21.40 each. Shipping costs €2.85 per unit originally bought, and fixed costs are €6,730. What is the final profit? Round only the final amount to two decimals.
 
-## Správný výsledek (spočítáno kódem – `retailer_profit.py`)
+## Correct result (computed with code – `retailer_profit.py`)
 
-| Položka | Výpočet | Částka |
+| Item | Calculation | Amount |
 |---|---|---|
-| Prodáno | ⌊1 247 × 0,83⌋ = ⌊1 035,01⌋ | 1 035 ks |
-| Vráceno | ⌊1 035 × 0,07⌋ = ⌊72,45⌋ | 72 ks |
-| Neprodáno | 1 247 − 1 035 | 212 ks |
-| Cena po slevě | 64,90 × 0,88 | €57,112 |
-| Tržby | 1 035 × 57,112 | €59 110,92 |
-| Refundace | 72 × 57,112 | −€4 112,064 |
-| Výprodej neprodaných | 212 × 21,40 | €4 536,80 |
-| Nákup | 1 247 × 38,75 | −€48 321,25 |
-| Doprava | 1 247 × 2,85 | −€3 553,95 |
-| Fixní náklady | | −€6 730,00 |
-| **Zisk** | | **€930,46** |
+| Sold | ⌊1,247 × 0.83⌋ = ⌊1,035.01⌋ | 1,035 units |
+| Returned | ⌊1,035 × 0.07⌋ = ⌊72.45⌋ | 72 units |
+| Unsold | 1,247 − 1,035 | 212 units |
+| Price after discount | 64.90 × 0.88 | €57.112 |
+| Revenue | 1,035 × 57.112 | €59,110.92 |
+| Refunds | 72 × 57.112 | −€4,112.064 |
+| Sale of unsold units | 212 × 21.40 | €4,536.80 |
+| Purchase | 1,247 × 38.75 | −€48,321.25 |
+| Shipping | 1,247 × 2.85 | −€3,553.95 |
+| Fixed costs | | −€6,730.00 |
+| **Profit** | | **€930.46** |
 
-Předpoklad: „full refund“ = vrácení ceny, kterou zákazník skutečně zaplatil (po slevě). Vrácené kusy se nezapočítávají do výprodeje (zadání říká, že je nelze znovu prodat).
+Assumption: “full refund” = refund of the price the customer actually paid (after the discount). Returned units are not included in the sale of unsold units (the task says they cannot be resold).
 
-## Výsledky modelů
+## Model results
 
-Pozn. k rozhraní ChatGPT: thinking se zapíná posuvníkem u výběru modelu – úplně vlevo = „Instantní“ (bez přemýšlení), posunutím doprava = „Intenzita přemýšlení“ (thinking model, nastavitelná délka přemýšlení).
+Note on the ChatGPT interface: thinking is switched on with a slider next to the model picker – far left = “Instant” (no thinking), moving right = “Thinking effort” (thinking model, adjustable length of thinking).
 
-| # | Model | Instrukce | Odpověď | Správně? |
+| # | Model | Instruction | Answer | Correct? |
 |---|---|---|---|---|
-| 1 | GPT-6.2 Instantní | Give only the final answer. | €909.72 | ❌ (o €20,74 méně) |
-| 2 | GPT-6.2 Instantní | Show the calculation before answering. | €930.46 | ✅ |
-| 3 | GPT-6.2, intenzita přemýšlení: Vysoká | Give only the final answer. | €930.46 | ✅ |
-| 4 | GPT-6.2, intenzita přemýšlení: Vysoká | Show the calculation before answering. | €930.46 | ✅ |
+| 1 | GPT-6.2 Instant | Give only the final answer. | €909.72 | ❌ (€20.74 too low) |
+| 2 | GPT-6.2 Instant | Show the calculation before answering. | €930.46 | ✅ |
+| 3 | GPT-6.2, thinking effort: High | Give only the final answer. | €930.46 | ✅ |
+| 4 | GPT-6.2, thinking effort: High | Show the calculation before answering. | €930.46 | ✅ |
 
-### Chat 2 – postup modelu (GPT-6.2 Instantní, „Show the calculation“)
+### Chat 2 – the model's calculation (GPT-6.2 Instant, “Show the calculation”)
 
 > - Units purchased: 1,247
 > - Units sold: ⌊1,247 × 0.83⌋ = 1,035
@@ -57,9 +57,9 @@ Pozn. k rozhraní ChatGPT: thinking se zapíná posuvníkem u výběru modelu �
 >
 > Profit = 59,535.656 − 58,605.20 = 930.456 → **Final profit = €930.46**
 
-Postup je správný; místo „tržby − refundace“ počítá rovnou s čistě prodanými kusy (963), což vede ke stejnému výsledku. Všechny mezivýsledky sedí s kódem.
+The calculation is correct; instead of “revenue − refunds” it directly uses the net units sold (963), which leads to the same result. All intermediate results match the code.
 
-### Chat 4 – postup modelu (GPT-6.2, intenzita přemýšlení Vysoká, „Show the calculation“)
+### Chat 4 – the model's calculation (GPT-6.2, thinking effort High, “Show the calculation”)
 
 > - Units purchased: 1,247; sold: ⌊1,247 × 0.83⌋ = 1,035; returned: ⌊1,035 × 0.07⌋ = 72; sold and not returned: 963; unsold: 212
 > - Discounted price: 64.90 × (1 − 0.12) = €57.112
@@ -67,20 +67,20 @@ Postup je správný; místo „tržby − refundace“ počítá rovnou s čist�
 > - Costs: purchase €48,321.25 + shipping €3,553.95 + fixed €6,730.00 = €58,605.20
 > - Profit = 59,535.656 − 58,605.20 = 930.456 → **Final profit = €930.46**
 
-Postup prakticky shodný s chatem 2; všechny mezivýsledky sedí s kódem.
+The calculation is practically identical to chat 2; all intermediate results match the code.
 
 ---
 
-## Srovnání a závěr
+## Comparison and conclusion
 
-| | Jen výsledek | S výpočtem |
+| | Final answer only | With calculation |
 |---|---|---|
-| **GPT-6.2 Instantní** (bez přemýšlení) | ❌ €909.72 | ✅ €930.46 |
-| **GPT-6.2 s přemýšlením** (Vysoká) | ✅ €930.46 | ✅ €930.46 |
-| **Kód (Python)** | ✅ €930.46 | |
+| **GPT-6.2 Instant** (no thinking) | ❌ €909.72 | ✅ €930.46 |
+| **GPT-6.2 with thinking** (High) | ✅ €930.46 | ✅ €930.46 |
+| **Code (Python)** | ✅ €930.46 | |
 
-- **Jediná chyba: model bez přemýšlení, který měl napsat rovnou výsledek.** Musel „spočítat“ vícekrokový příklad během pár tokenů čísla – na jeden token připadá jen omezené množství výpočtu, takže výsledek odhadl. Chybná odpověď (€909.72) přitom vypadá stejně přesvědčivě jako správná.
-- **„Show the calculation“** pomůže i modelu bez přemýšlení: mezivýsledky se zapíšou do textu a model na ně dál navazuje → výpočet se rozloží do malých zvládnutelných kroků (chain of thought).
-- **Thinking model** dělá totéž automaticky – rozepisuje si postup ve skrytých tokenech přemýšlení, proto byl správně i v režimu „jen výsledek“. Tuto schopnost se naučil reinforcement learningem (aritmetika má ověřitelnou správnou odpověď → snadno se odměňuje).
-- **Ani správný postup ale není důkaz** – model stále „předpovídá text“. Spolehlivé ověření = spustit kód (`retailer_profit.py`), který počítá explicitní aritmetikou.
-- **Byznys:** u faktur, rozpočtů a výpočtů zisku nežádat „jen číslo“; použít thinking model nebo nechat rozepsat postup, a výsledek ověřit kódem / tabulkou.
+- **The only mistake: the model without thinking that had to write the result straight away.** It had to “compute” a multi-step problem within the few tokens of a number – only a limited amount of computation is available per token, so it estimated the result. Yet the wrong answer (€909.72) looks just as convincing as the correct one.
+- **“Show the calculation”** helps even the model without thinking: intermediate results are written into the text and the model builds on them → the calculation is split into small, manageable steps (chain of thought).
+- **The thinking model** does the same automatically – it writes out the steps in hidden thinking tokens, so it was correct even in the “final answer only” mode. It learned this ability through reinforcement learning (arithmetic has a verifiable correct answer → easy to reward).
+- **But even a correct calculation is not proof** – the model still “predicts text”. Reliable check = run code (`retailer_profit.py`), which computes with explicit arithmetic.
+- **Business:** for invoices, budgets and profit calculations, do not ask for “just the number”; use a thinking model or have the steps written out, and check the result with code / a spreadsheet.

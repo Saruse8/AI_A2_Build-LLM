@@ -1,17 +1,17 @@
-"""Ověření příkladu s maloobchodníkem (krok 6c) – přesná aritmetika v kódu."""
+"""Check of the retailer example (step 6c) – exact arithmetic in code."""
 from decimal import Decimal as D, ROUND_HALF_UP
 import math
 
 bought = 1247
 cost, price, disc = D("38.75"), D("64.90"), D("0.12")
 
-sold = math.floor(bought * D("0.83"))        # 83 %, zaokrouhleno dolů
-returned = math.floor(sold * D("0.07"))      # 7 % prodaných, zaokrouhleno dolů
-unsold = bought - sold                        # vrácené kusy se znovu neprodávají
-net_price = price * (1 - disc)                # cena po 12% slevě
+sold = math.floor(bought * D("0.83"))        # 83 %, rounded down
+returned = math.floor(sold * D("0.07"))      # 7 % of sold units, rounded down
+unsold = bought - sold                        # returned units are not resold
+net_price = price * (1 - disc)                # price after the 12 % discount
 
 revenue = sold * net_price
-refunds = returned * net_price                # plná refundace = to, co zákazník zaplatil
+refunds = returned * net_price                # full refund = what the customer paid
 unsold_rev = unsold * D("21.40")
 purchase = bought * cost
 shipping = bought * D("2.85")

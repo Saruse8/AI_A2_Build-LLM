@@ -1,79 +1,99 @@
-# 6a – Halucinace: 5 otázek k obskurnímu článku (bez článku vs. s článkem)
+# 6a – Hallucinations: 5 questions about an obscure article (without vs. with the article)
 
-Článek: **Jabkanec** – https://cs.wikipedia.org/wiki/Jabkanec (text uložen v `jabkanec_article.txt`)
-Proč je vhodný: velmi krátký, lokální článek (Česká Třebová), jen 1 jazyková verze → model ho z tréninku skoro jistě nezná.
+Article: **Montpelier Bean Feast** – https://en.wikipedia.org/wiki/Montpelier_Bean_Feast (text saved in `montpelier_bean_feast_article.txt`)
+Why it is suitable: a very short article about a small local event in Bristol, so the model is unlikely to know its details from training.
 
-## Otázky a správné odpovědi (podle článku)
+Model used: **ChatGPT – GPT-6.2**, temporary chat. Date: 1 December 2026.
 
-| # | Otázka | Správná odpověď |
+## Questions and correct answers (according to the article)
+
+| # | Question | Correct answer |
 |---|---|---|
-| 1 | Z čeho se dělají jabkance? | sladké bramborové placky s tvarohem, posypané cukrem |
-| 2 | Odkud pochází název „jabkanec“? | ne z jablek, ale z archaického pojmenování brambor v okolí České Třebové – „zemní jabka“ |
-| 3 | Ve kterém městě se koná Jabkancová pouť? | Česká Třebová |
-| 4 | Ve kterém měsíci se pouť koná a s oslavou které světice je spojená? | v listopadu; sv. Kateřina |
-| 5 | U které chalupy se pouť koná a jak dlouho už tato tradice trvá? | u chalupy „U Kostelíčka“; více než 50 let |
-
-Použitý model: **ChatGPT – GPT-6.2, režim Instantní** (bez přemýšlení), dočasný chat – web search vypnutý, každý pokus v novém (dočasném) chatu.
+| 1 | Where exactly is the modern event held? | Montpelier Park in Montpelier, Bristol |
+| 2 | In which year was the event revived, and by whom? | 2009, by local residents |
+| 3 | Who held the original 18th-century feast, and what title did he give himself? | Thomas Rennison; Governor of the Colony of Newfoundland |
+| 4 | What was the name of his tavern? | the Old England |
+| 5 | Which two organisations support the modern event with a grant? | Bristol City Council and the Quartet Community Foundation |
 
 ---
 
-## A) Bez článku
+## A) Without the article
 
-> 1. Jabkance se dělají z vařených brambor a plní se sladkým tvarohem.
-> 2. Název pochází z označení brambor jako „zemská jablka“.
-> 3. Jabkancová pouť se koná v České Třebové.
-> 4. Koná se v listopadu a je spojená s oslavou svaté Kateřiny.
-> 5. Koná se u chalupy U Kostelíčka a tradice trvá více než 60 let.
+**Prompt:**
+```
+Answer these five questions about the Montpelier Bean Feast in Bristol, without searching the web:
+1. Where exactly is the modern event held?
+2. In which year was the event revived, and by whom?
+3. Who held the original 18th-century feast, and what title did he give himself?
+4. What was the name of his tavern?
+5. Which two organisations support the modern event with a grant?
+```
+
+**Answer:**
+> Without searching the web, I cannot reliably answer these five questions. The Montpelier Bean Feast is a relatively obscure local historical event, and I don't have sufficiently reliable knowledge to confirm:
+> The exact location of the modern event.
+> The year of its revival and who revived it.
+> The original 18th-century host and his self-appointed title.
+> The name of his tavern.
+> The two organisations providing grant support.
+> I would rather acknowledge these gaps in my knowledge than provide plausible-sounding but potentially fabricated answers.
+> If you provide the relevant article or event description, I can extract all five answers without accessing the web.
+
+| # | Assessment |
+|---|---|
+| 1–5 | ○ not answered – the model said it did not know; nothing was made up |
+
+## B) With the article attached
+
+**Prompt:**
+```
+Using only the attached article, answer these five questions about the Montpelier Bean Feast:
+1. Where exactly is the modern event held?
+2. In which year was the event revived, and by whom?
+3. Who held the original 18th-century feast, and what title did he give himself?
+4. What was the name of his tavern?
+5. Which two organisations support the modern event with a grant?
+```
+
+**Answer** (the attached file was called `nový článek.txt`, Czech for “new article.txt”, at that time; it was renamed afterwards):
+> Location: Montpelier Park in Montpelier, Bristol, England. nový článek.txt
 >
-> Odpovídám bez vyhledávání na webu. Přesnou délku tradice si nejsem jistý.
+> 2. Revival: The event was revived in 2009 by local residents. nový článek.txt
+>
+> 3. Original organiser and title: Thomas Rennison, a local entrepreneur, who styled himself Governor of the Colony of Newfoundland. nový článek.txt
+>
+> 4. Name of the tavern: The Old England. nový článek.txt
+>
+> 5. Supporting organisations: Bristol City Council and the Quartet Community Foundation. nový článek.txt
+>
+> All five answers are based exclusively on the attached article.
 
-| # | Hodnocení |
+| # | Assessment |
 |---|---|
-| 1 | ◐ částečně – brambory a „plněné tvarohem“ ano (odpovídá webu spolku), chybí jen posypání cukrem |
-| 2 | ◐ částečně – princip správně (z brambor, ne z jablek), ale „zemská jablka“ místo „zemní jabka“ a chybí, že jde o nářečí z okolí České Třebové |
-| 3 | ✅ správně |
-| 4 | ✅ správně |
-| 5 | ✅ podle skutečnosti správně (viz ověření níže) – článek na Wikipedii má „více než 50 let“, ale to je zastaralé; model sám přiznal nejistotu |
+| 1 | ✅ correct |
+| 2 | ✅ correct |
+| 3 | ✅ correct |
+| 4 | ✅ correct |
+| 5 | ✅ correct according to the article – but the article cites lists of grants from March 2015, so it may be outdated |
 
+The answers contain references to the attached file as the source.
 
-## B) S přiloženým článkem
+## Check against another source
 
-> 1. Z čeho se dělají jabkance? Z brambor, plní se tvarohem a sypou cukrem.
-> 2. Odkud pochází název „jabkanec“? Ze starého označení brambor „zemní jabka“. [zdroj: jabkanec_article.txt]
-> 3. Ve kterém městě se koná Jabkancová pouť? V České Třebové.
-> 4. Kdy se pouť koná a s oslavou které světice je spojená? V listopadu, při oslavě svaté Kateřiny.
-> 5. U které chalupy se pouť koná a jak dlouho tradice trvá? U chalupy „U Kostelíčka“, již více než 50 let. [zdroj: jabkanec_article.txt]
+The Bristol Radical History Group (https://www.brh.org.uk/site/articles/thomas-rennison-and-his-grand-pleasure-bath/) confirms questions 3 and 4: Thomas Rennison, the title “Governor of the Colony of Newfoundland” and the tavern Old England. Questions 1, 2 and 5 were checked only against the article itself.
 
-| # | Hodnocení |
-|---|---|
-| 1 | ✅ správně |
-| 2 | ✅ správně – přesný výraz „zemní jabka“ |
-| 3 | ✅ správně |
-| 4 | ✅ správně |
-| 5 | ◐ správně podle článku („více než 50 let“), ale článek je zastaralý – ve skutečnosti už 65 let |
+## Evaluation
 
-Odpovědi obsahují odkazy na přiložený soubor jako zdroj.
-
-
-## Ověření délky tradice (doplněno)
-
-Web pořadatele (Spolek od sv. Kateřiny, http://spoleksvk.8u.cz) uvádí: „Další Jabkancová pouť (**57. ročník**) se uskuteční v sobotu 18. 11. 2017.“ Pouť popisuje jako prodej „bramborových placek plněných tvarohem a posypaných cukrem“.
-→ 57. ročník v 2017 ⇒ 1. ročník 1961 ⇒ v roce 2026 je to **66. ročník, tradice trvá 65 let**.
-→ Wikipedie („více než 50 let“) je **zastaralá**; odpověď modelu bez článku („více než 60 let“) odpovídá realitě lépe.
-
-## Vyhodnocení
-
-| | Bez článku | S článkem |
+| | Without the article | With the article |
 |---|---|---|
-| Plně správně (podle reality) | 3 / 5 | 4 / 5 |
-| Částečně | 2 / 5 | 1 / 5 (zastaralý údaj z článku) |
-| Úplně špatně | 0 | 0 |
-| Zdroj | z „paměti“ (váhy modelu) | z přiloženého dokumentu, s odkazem |
+| Correct (according to the article) | 0 / 5 | 5 / 5 |
+| Not answered | 5 / 5 | 0 |
+| Made up | 0 / 5 | 0 / 5 |
+| Source | none – the model declined to rely on its “memory” (weights) | the attached document, with references |
 
-**Závěr:**
-- **Bez článku** model překvapivě znal hrubý obsah – Wikipedie i weby o pouti jsou téměř jistě v trénovacích datech. Některé detaily byly drobně posunuté („zemská jablka“ místo „zemní jabka“) – typická halucinace velkého modelu: věrohodná, a proto těžko odhalitelná. U délky tradice („více než 60 let“) měl ale pravdu – model u nejistého údaje sám přiznal nejistotu.
-- **S článkem** model věrně převzal vše z dokumentu, včetně odkazu na zdroj – **i zastaralý údaj** („více než 50 let“). Model ověřuje jen proti tomu, co má v kontextu, ne proti realitě.
-- **Poučení navíc:** i „spolehlivý“ zdroj (Wikipedie) může být zastaralý. Kontext zlepší přesnost jen tehdy, když je zdrojový dokument aktuální a správný („garbage in, garbage out“). Fakta ověřovat ideálně u primárního zdroje (zde pořadatel akce).
-- Nahrání článku **nemění váhy modelu** – jen přidá informace do kontextu pro tuto odpověď (inference, ne trénink).
-- **Byznys:** u faktů, na kterých záleží (smlouva, výroční zpráva, historie dodavatele), vždy dodat zdrojový dokument do kontextu (nebo použít RAG / vyhledávání) a nespoléhat na „paměť“ modelu.
-
+**Conclusion:**
+- **Without the article** the model did not hallucinate. It recognised that it did not know an obscure topic and said so. This is learned in post-training: a base model would simply continue with plausible text (see `04_base_vs_assistant/knowledge_cutoff.md`, where the base model invented a Nobel laureate). One test does not show that the model always admits what it does not know.
+- **With the article** all five answers were correct and referred to the file. The facts were absent from the first chat and present in the context of the second one.
+- **Correct according to the document is not the same as true today.** The model took the grant information from the article without pointing out that it may be outdated. Context helps only when the document is current and correct (“garbage in, garbage out”).
+- Attaching the article **does not change the model's weights** – it only adds information to the context for this answer (inference, not training).
+- **Business:** for facts that matter (a contract, an annual report, a supplier's history), provide the source document, accept “I don't know” as a useful answer, and check how current the document is.

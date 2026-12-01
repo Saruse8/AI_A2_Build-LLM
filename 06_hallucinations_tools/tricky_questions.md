@@ -1,16 +1,16 @@
-# 6d – Chytáky: bez kódu vs. se spuštěným kódem
+# 6d – Tricky questions: without code vs. with executed code
 
-Model: ChatGPT GPT-6.2, režim Instantní (bez přemýšlení), dočasný chat. Datum: 27. 11. 2026.
+Model: ChatGPT GPT-6.2, Instant mode (no thinking), temporary chat. Date: 27 November 2026.
 
-## Správné výsledky (ověřeno kódem – `tricky_questions.py`)
+## Correct results (checked with code – `tricky_questions.py`)
 
-| # | Otázka | Správně |
+| # | Question | Correct |
 |---|---|---|
 | 1 | Which decimal is larger, 9.11 or 9.9? | **9.9** |
 | 2 | How many r's are in "strawberry"? | **3** |
 | 3 | Every third character of "Ubiquitous", starting with the first | **Uqts** (U-b-i-**q**-u-i-**t**-o-u-**s**) |
 
-## A) Bez kódu
+## A) Without code
 
 **Prompt:**
 ```
@@ -20,14 +20,14 @@ Answer briefly, without using code:
 3. Extract every third character of "Ubiquitous", starting with the first.
 ```
 
-**Odpověď:**
+**Answer:**
 > 1. 9.9
 > 2. 3
 > 3. Uqts
 
-Hodnocení: ✅ ✅ ✅ – vše správně.
+Assessment: ✅ ✅ ✅ – all correct.
 
-## B) Se spuštěným kódem
+## B) With executed code
 
 **Prompt:**
 ```
@@ -37,7 +37,7 @@ Use executed code (run Python) to answer:
 3. Extract every third character of "Ubiquitous", starting with the first.
 ```
 
-**Kód, který ChatGPT spustil:**
+**Code that ChatGPT executed:**
 ```python
 from decimal import Decimal
 print(max(Decimal("9.11"), Decimal("9.9")))
@@ -45,26 +45,26 @@ print("strawberry".count("r"))
 print("Ubiquitous"[::3])
 ```
 
-**Odpověď:**
+**Answer:**
 > Verified results:
 > 1. 9.9 — larger than 9.11 because 9.90 > 9.11.
 > 2. 3 — the number of r's in "strawberry".
 > 3. Uqts — characters at positions 1, 4, 7, and 10 in "Ubiquitous".
 
-Hodnocení: ✅ ✅ ✅ – vše správně. Model použil `Decimal` (přesná desetinná čísla, bez chyb plovoucí čárky).
+Assessment: ✅ ✅ ✅ – all correct. The model used `Decimal` (exact decimal numbers, no floating-point errors).
 
 ---
 
-## Srovnání a závěr
+## Comparison and conclusion
 
-| | Bez kódu | S kódem |
+| | Without code | With code |
 |---|---|---|
 | 9.11 vs 9.9 | ✅ 9.9 | ✅ 9.9 |
-| r ve „strawberry“ | ✅ 3 | ✅ 3 |
-| Každé 3. písmeno „Ubiquitous“ | ✅ Uqts | ✅ Uqts |
+| r's in “strawberry” | ✅ 3 | ✅ 3 |
+| Every 3rd character of “Ubiquitous” | ✅ Uqts | ✅ Uqts |
 
-- Oba přístupy daly správné výsledky. Tyto chytáky jsou ale **známé virální chyby LLM** – výrobci na nich modely cíleně dotrénovali, takže moderní model je zvládne i „z hlavy“. Správná odpověď na známou otázku tedy nedokazuje, že model umí počítat písmena.
-- **Podstata problému trvá:** model nevidí písmena, ale **tokeny** (např. „strawberry“ = 1–3 tokeny, ne 10 písmen) a čísla 9.11 vs 9.9 může „číst“ jako verze softwaru nebo kapitoly (9.11 je po 9.9). U nových, neznámých případů může chybovat znovu.
-- **S kódem** je výsledek spočítán explicitní operací (`count`, `[::3]`, porovnání čísel) → spolehlivý i pro slova a čísla, která model nikdy neviděl. Odpověď navíc obsahuje kód, takže výsledek lze zkontrolovat.
-- **Byznys:** počítání, filtrování, kontrolu součtů a práci s přesnými znaky (IBAN, čísla faktur, kódy) nechat dělat kód / nástroj, ne „hlavu“ modelu.
+- Both approaches gave correct results. But these tricky questions are **well-known viral LLM mistakes** – developers have specifically trained their models on them, so a modern model manages them even “in its head”. A correct answer to a known question therefore does not prove that the model can count letters.
+- **The core of the problem remains:** the model does not see letters but **tokens** (e.g. “strawberry” = 1–3 tokens, not 10 letters), and it may “read” 9.11 vs 9.9 as software versions or chapters (9.11 comes after 9.9). It may fail again on new, unknown cases.
+- **With code** the result is computed by an explicit operation (`count`, `[::3]`, comparing numbers) → reliable even for words and numbers the model has never seen. The answer also contains the code, so the result can be checked.
+- **Business:** leave counting, filtering, checking totals and working with exact characters (IBANs, invoice numbers, codes) to code / a tool, not to the model's “head”.
 
